@@ -1,0 +1,26 @@
+# Дополнительная защита папки admin/
+
+# -------------------------------------------------------
+# Отключаем просмотр директорий
+# -------------------------------------------------------
+Options -Indexes
+
+# -------------------------------------------------------
+# Разрешаем доступ только к login.php, index.php, logout.php
+# и файлам в подпапках (includes, assets).
+# Прямой доступ к *.php файлам — только через PHP.
+# -------------------------------------------------------
+<FilesMatch "\.php$">
+    Order allow,deny
+    Allow from all
+</FilesMatch>
+
+# -------------------------------------------------------
+# Security Headers для admin/
+# -------------------------------------------------------
+<IfModule mod_headers.c>
+    Header always set X-Frame-Options "DENY"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Cache-Control "no-store, no-cache, must-revalidate"
+    Header always set Pragma "no-cache"
+</IfModule>

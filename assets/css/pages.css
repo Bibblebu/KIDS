@@ -1,0 +1,395 @@
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 0;
+}
+.hero-content {
+    flex: 1;
+}
+.hero-tag {
+    display: inline-block;
+    background-color: var(--primary);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 500;
+    margin-bottom: 20px;
+    color: #5d4f31;
+}
+.hero-title {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+.hero-highlight {
+    background-color: var(--tertiary);
+    padding: 5px 15px;
+    display: inline-block;
+    border-radius: 8px;
+    color: #4a2b37;
+}
+.hero-desc {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 40px;
+    max-width: 500px;
+}
+.hero-actions {
+    display: flex;
+    gap: 20px;
+}
+.hero-image-wrapper {
+    flex: 1;
+    position: relative;
+}
+.hero-image {
+    width: 100%;
+    border-radius: 40px;
+    box-shadow: var(--shadow);
+}
+.hero-badge {
+    position: absolute;
+    bottom: -20px;
+    left: -20px;
+    background: var(--neutral);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    max-width: 250px;
+}
+.hero-badge-icon {
+    width: 40px;
+    height: 40px;
+    background: var(--secondary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1a4b77;
+}
+
+/* About Section */
+.about {
+    padding: 80px 0;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.about-content {
+    flex: 1;
+}
+.about-title {
+    font-size: 42px;
+    margin-bottom: 30px;
+}
+.about-desc {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #555;
+}
+.about-quote {
+    background-color: #f1ebd7;
+    padding: 30px;
+    border-radius: var(--border-radius);
+    font-size: 20px;
+    font-family: var(--font-heading);
+    margin-bottom: 30px;
+}
+.about-quote .highlight {
+    background-color: var(--tertiary);
+    padding: 0 5px;
+}
+.about-note {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-style: italic;
+    color: #666;
+}
+.about-image-wrapper {
+    flex: 1;
+    position: relative;
+}
+.about-image {
+    width: 100%;
+    border-radius: 40px;
+}
+
+/* Advantages Section */
+.advantages {
+    padding: 80px 0;
+    text-align: center;
+}
+.adv-title {
+    font-size: 36px;
+    margin-bottom: 60px;
+}
+.adv-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    text-align: left;
+}
+.adv-card {
+    background: transparent;
+}
+.adv-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: var(--btn-primary-bg);
+}
+.adv-subtitle {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.adv-text {
+    color: #666;
+    margin-bottom: 25px;
+    min-height: 80px;
+}
+.adv-image {
+    width: 100%;
+    border-radius: var(--border-radius);
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Programs Section */
+.programs {
+    padding: 80px 0;
+    background-color: #fdfcee;
+    border-radius: 60px;
+}
+.programs-title {
+    text-align: center;
+    font-size: 42px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+.programs-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 60px;
+}
+.prog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+.prog-card {
+    background: var(--white);
+    border-radius: var(--border-radius);
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+    transition: var(--transition);
+    position: relative;
+    overflow: hidden;
+}
+.prog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+.prog-icon-wrapper {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+.prog-name {
+    font-size: 22px;
+    margin-bottom: 15px;
+    font-family: var(--font-heading);
+}
+.prog-desc {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+.prog-tag {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Cabinet & Schedule */
+.cabinet-layout {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+}
+.sidebar {
+    width: 250px;
+    background: var(--white);
+    padding: 30px 20px;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    height: fit-content;
+}
+.sidebar-menu a {
+    display: block;
+    padding: 12px 15px;
+    border-radius: 8px;
+    color: #555;
+    margin-bottom: 5px;
+    font-weight: 500;
+    transition: var(--transition);
+}
+.sidebar-menu a:hover, .sidebar-menu a.active {
+    background-color: var(--secondary);
+    color: #1a4b77;
+}
+.cabinet-content {
+    flex: 1;
+}
+
+/* Schedule Table */
+.schedule-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 10px;
+}
+.schedule-table th {
+    font-family: var(--font-heading);
+    font-size: 20px;
+    padding: 15px;
+    text-align: left;
+    color: #333;
+}
+.schedule-table td {
+    background: var(--white);
+    padding: 15px;
+    border-radius: var(--border-radius-sm);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    vertical-align: top;
+}
+.time-col {
+    font-weight: 600;
+    font-size: 18px;
+    width: 80px;
+    text-align: center;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+.slot-card {
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    position: relative;
+}
+.slot-title {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.slot-meta {
+    font-size: 12px;
+    color: rgba(0,0,0,0.6);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.slot-action {
+    margin-top: 10px;
+}
+
+/* ===================================================
+   Mobile Responsive — iPhone SE (375px) and up
+   =================================================== */
+@media (max-width: 768px) {
+
+    /* Hero */
+    .hero {
+        flex-direction: column;
+        padding: 30px 16px 20px;
+        gap: 20px;
+    }
+    .hero-content {
+        order: 1;
+        text-align: center;
+        padding: 0;
+    }
+    .hero-image-wrapper {
+        order: 2;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+    .hero-title {
+        font-size: 30px !important;
+        line-height: 1.25;
+    }
+    .hero-highlight {
+        font-size: 26px;
+        line-height: 1.4;
+    }
+    .hero-desc {
+        font-size: 15px;
+        max-width: 100%;
+    }
+    .hero-actions {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .hero-badge {
+        position: relative;
+        bottom: auto;
+        left: auto;
+        margin: 15px auto 0;
+        max-width: 260px;
+    }
+
+    /* About Page */
+    .about-grid {
+        grid-template-columns: 1fr !important;
+    }
+    .about-grid > div:last-child {
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    /* Advantages grid */
+    .adv-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Programs grid */
+    .prog-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    /* Cabinet */
+    .cabinet-layout {
+        flex-direction: column;
+        padding: 0 16px;
+        margin-top: 20px;
+    }
+    .sidebar {
+        width: 100%;
+    }
+    .cabinet-content {
+        min-width: 0;
+    }
+
+    /* Schedule */
+    .schedule-table, .schedule-table thead, .schedule-table tbody, .schedule-table tr, .schedule-table td, .schedule-table th {
+        display: block;
+        width: 100%;
+    }
+    .schedule-table thead {
+        display: none;
+    }
+}

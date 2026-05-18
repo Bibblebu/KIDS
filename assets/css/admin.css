@@ -1,0 +1,97 @@
+/* =============================================
+   Админ-панель — мобильная адаптация
+   ============================================= */
+
+/* ── Топ-бар (виден только на мобиле) ──────── */
+.admin-topbar {
+    display: none;
+}
+
+
+/* ── Мобильные стили ────────────────────────── */
+@media (max-width: 768px) {
+
+    /* Топ-бар */
+    .admin-topbar {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        position: fixed;
+        top: 0; left: 0; right: 0;
+        height: 56px;
+        background: var(--btn-primary-bg);
+        color: #fff;
+        padding: 0 16px;
+        z-index: 1000;
+        box-shadow: 0 2px 8px rgba(0,0,0,.2);
+    }
+    .admin-topbar__hamburger {
+        background: none;
+        border: none;
+        color: #fff;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        padding: 4px;
+        border-radius: 8px;
+        transition: background .15s;
+        flex-shrink: 0;
+        -webkit-tap-highlight-color: transparent;
+    }
+    .admin-topbar__hamburger:active { background: rgba(255,255,255,.2); }
+    .admin-topbar__hamburger .material-icons { font-size: 28px; }
+    .admin-topbar__title {
+        font-family: var(--font-heading);
+        font-size: 17px;
+        font-weight: 600;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    /* Отступ сверху под топ-бар */
+    .cabinet-layout {
+        padding: 0 12px !important;
+        margin-top: 72px !important;
+    }
+    .cabinet-content { min-width: 0; }
+
+    /* Сайдбар — drawer слева, полная высота вьюпорта */
+    .sidebar {
+        position: fixed !important;
+        top: 0 !important;            /* от верха вьюпорта, не страницы */
+        left: -280px !important;
+        bottom: 0 !important;
+        width: 260px !important;
+        z-index: 1001 !important;     /* выше топбара (1000) */
+        padding-top: 56px !important; /* отступ под топбар */
+        border-radius: 0 20px 20px 0 !important;
+        overflow-y: auto;
+        transition: left .28s ease;
+        box-shadow: 4px 0 24px rgba(0,0,0,.18);
+    }
+    .sidebar.open { left: 0 !important; }
+
+    /* Заголовок страницы */
+    .cabinet-content h2 {
+        font-size: 20px !important;
+        margin-bottom: 16px !important;
+    }
+
+    /* Таблицы — горизонтальный скролл */
+    .admin-table-wrap {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border-radius: 16px;
+    }
+
+    /* Формы — 1 колонка */
+    .admin-grid-2 { grid-template-columns: 1fr !important; }
+
+    /* Кнопки */
+    .admin-actions { flex-wrap: wrap; gap: 6px !important; }
+
+    /* Форма добавления программы */
+    .add-prog-form { flex-direction: column !important; }
+    .add-prog-form input, .add-prog-form select { width: 100% !important; }
+}
